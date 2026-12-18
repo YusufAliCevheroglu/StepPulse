@@ -1,0 +1,29 @@
+# Derleme çıktıları
+STM32_Firmware/Debug/
+STM32_Firmware/Release/
+STM32_Firmware/.settings/language.settings.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Çalışma sırasında oluşan ölçüm verileri, ayarlar ve modeller
+PC_Arayuz/veri/
+
+# Başvuru belgeleri (kişisel bilgi içerir)
+Basvurular/
+
+# Editör / sistem
+.vs/
+*.user
+Thumbs.db
+desktop.ini
+
+# Kişisel editör ayarı (yerel yol içerir)
+PC_Arayuz/.vscode/settings.json
+
+# Tanıtım belgeleri (depoya dahil değil)
+*.pdf
+*.xlsx
+Kizak_Sistemi_Veri/

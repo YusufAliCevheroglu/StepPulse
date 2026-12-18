@@ -1,0 +1,48 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{5b0f6a3e-1c2d-4e7a-9b8c-2f3e4d5a6b7c}</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>main.py</StartupFile>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>Kizak_Arayuz</Name>
+    <RootNamespace>Kizak_Arayuz</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="main.py" />
+    <Compile Include="arayuz\__init__.py" />
+    <Compile Include="arayuz\ana_pencere.py" />
+    <Compile Include="arayuz\ayarlar.py" />
+    <Compile Include="arayuz\ayarlar_penceresi.py" />
+    <Compile Include="arayuz\baglanti.py" />
+    <Compile Include="arayuz\dijital_ikiz.py" />
+    <Compile Include="arayuz\ortak.py" />
+    <Compile Include="arayuz\panel_analiz.py" />
+    <Compile Include="arayuz\panel_grafik.py" />
+    <Compile Include="arayuz\panel_kalibrasyon.py" />
+    <Compile Include="arayuz\panel_omur.py" />
+    <Compile Include="arayuz\panel_saglik.py" />
+    <Compile Include="arayuz\panel_sinyal.py" />
+    <Compile Include="arayuz\pdf_rapor.py" />
+    <Compile Include="arayuz\rutinler.py" />
+    <Compile Include="arayuz\saglik_modeli.py" />
+    <Compile Include="arayuz\simulator.py" />
+    <Compile Include="arayuz\sinyal_kontrol.py" />
+    <Compile Include="arayuz\sinyaller.py" />
+    <Compile Include="arayuz\sirali_islem.py" />
+    <Compile Include="arayuz\veri_kaydi.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="arayuz\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="requirements.txt" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>
+
